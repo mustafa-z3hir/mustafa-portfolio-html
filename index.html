@@ -1,0 +1,202 @@
+<!DOCTYPE html>
+<html lang="tr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Mustafa Işık — Sorun Çözen Yazılım Geliştirici</title>
+<meta name="description" content="Mustafa Işık: gerçek sorunlara çalışan çözümler üreten yazılım geliştirici. Full-stack, yapay zekâ ve otomasyon, BT altyapısı. İstanbul.">
+<meta property="og:title" content="Mustafa Işık — Sorun Çözen Yazılım Geliştirici">
+<meta property="og:description" content="Sorun → Çözüm → Sonuç: projelerim vaka çalışması olarak.">
+<meta property="og:type" content="profile">
+<style>
+:root{--bg:#07080a;--card:#0f1114;--line:#22262c;--fg:#eef0f2;--mut:#98a0aa;--ac:#f5b82e;--ok:#4ade80;--bad:#f87171;
+--mono:ui-monospace,"JetBrains Mono",Consolas,monospace;--sans:system-ui,"Segoe UI",Roboto,sans-serif;color-scheme:dark}
+*{box-sizing:border-box}html{scroll-behavior:smooth;scroll-padding-top:80px}
+body{margin:0;background:var(--bg);color:var(--fg);font:16px/1.65 var(--sans)}
+body:before{content:"";position:fixed;inset:0;background:radial-gradient(ellipse at 50% -10%,#f5b82e22,transparent 60%);pointer-events:none}
+a{color:inherit}main{position:relative;max-width:1100px;margin:0 auto;padding:0 22px}
+nav{position:sticky;top:10px;z-index:10;max-width:760px;margin:10px auto 0;display:flex;justify-content:space-between;align-items:center;gap:12px;background:#0a0b0dee;border:1px solid var(--line);border-radius:99px;padding:8px 12px;backdrop-filter:blur(10px);font-size:14px}
+nav b{background:var(--ac);color:#111;border-radius:7px;padding:5px 8px;font:700 12px var(--mono)}
+nav .l{display:flex;gap:18px}nav .l a{text-decoration:none;color:var(--mut)}nav .l a:hover{color:var(--ac)}
+.sw{display:flex;border:1px solid var(--line);border-radius:6px;overflow:hidden;font:600 11px var(--mono)}
+.sw button{background:none;border:0;color:var(--mut);padding:5px 9px;cursor:pointer;font:inherit}.sw button.on{background:var(--fg);color:#000}
+.hero{padding:90px 0 70px}
+.tag{display:inline-block;border:1px solid var(--line);padding:6px 12px;font:600 12px var(--mono);letter-spacing:.06em;color:var(--mut)}
+.tag:before{content:"";display:inline-block;width:7px;height:7px;border-radius:50%;background:var(--ok);margin-right:8px}
+h1{font-size:clamp(38px,7vw,78px);line-height:1.02;letter-spacing:-.04em;margin:22px 0 18px;font-weight:800}
+h1 em{font-style:normal;background:var(--ac);color:#111;padding:0 .15em}
+.lead{font-size:clamp(17px,2vw,21px);color:var(--mut);max-width:60ch}.lead b{color:var(--fg)}
+.btns{display:flex;flex-wrap:wrap;gap:10px;margin:28px 0}
+.b{display:inline-block;border:1px solid var(--line);background:var(--card);padding:12px 18px;font:600 13px var(--mono);letter-spacing:.06em;text-transform:uppercase;text-decoration:none;cursor:pointer;color:var(--fg)}
+.b:hover{border-color:var(--ac);color:var(--ac)}.b.p{background:var(--ac);border-color:var(--ac);color:#111}.b.p:hover{filter:brightness(1.1);color:#111}
+.stats{display:flex;flex-wrap:wrap;gap:34px;border-top:1px solid var(--line);padding-top:20px;margin-top:10px}
+.stats b{display:block;font:700 28px var(--mono);color:var(--ac)}.stats small{font:12px var(--mono);color:var(--mut);text-transform:uppercase;letter-spacing:.06em}
+section{padding:70px 0;border-top:1px solid var(--line)}
+.eye{font:600 12px var(--mono);letter-spacing:.2em;color:var(--ac);text-transform:uppercase}
+h2{font-size:clamp(30px,5vw,52px);line-height:1.05;letter-spacing:-.03em;margin:10px 0 14px}
+.sub{color:var(--mut);max-width:62ch;margin:0}
+.cases{display:grid;gap:18px;margin-top:34px}
+.case{background:var(--card);border:1px solid var(--line);padding:26px;transition:border-color .2s}
+.case:hover{border-color:var(--ac)}
+.case header{display:flex;justify-content:space-between;gap:12px;flex-wrap:wrap;align-items:baseline}
+.case h3{margin:0;font-size:26px;letter-spacing:-.02em}
+.st{font:600 10.5px var(--mono);border:1px solid var(--ac);color:var(--ac);padding:3px 8px;letter-spacing:.08em}
+.psr{display:grid;grid-template-columns:repeat(3,1fr);gap:18px;margin:18px 0}
+.psr div{border-left:2px solid var(--line);padding-left:14px}
+.psr div:nth-child(1){border-color:var(--bad)}.psr div:nth-child(2){border-color:var(--ac)}.psr div:nth-child(3){border-color:var(--ok)}
+.psr h4{margin:0 0 4px;font:700 11px var(--mono);letter-spacing:.14em;text-transform:uppercase;color:var(--mut)}
+.psr p{margin:0;font-size:15px;color:#cfd3d8}
+.chips{display:flex;flex-wrap:wrap;gap:8px;margin-top:6px}
+.chip{font:12.5px var(--mono);border:1px solid var(--line);padding:4px 10px;background:#0b0c0e;color:var(--mut)}
+.chip:hover{border-color:var(--ac);color:var(--ac)}
+.grp{margin:24px 0 8px;font:600 11px var(--mono);color:var(--mut);letter-spacing:.14em}
+.two{display:grid;grid-template-columns:repeat(auto-fit,minmax(300px,1fr));gap:16px;margin-top:30px}
+.col{border:1px solid var(--line);background:var(--card);padding:24px}.col h3{margin:0 0 10px;font-size:22px}
+ul{padding-left:18px;margin:0}li{color:var(--mut);margin:6px 0;font-size:15px}
+.cbox{text-align:center;background:var(--card);border:1px solid var(--line);border-radius:14px;padding:clamp(34px,6vw,70px) 20px}
+.cbox .sub{margin:0 auto 24px}
+.pills{display:flex;gap:10px;justify-content:center;flex-wrap:wrap}
+.pills a{border:1px solid var(--line);padding:12px 20px;text-decoration:none;background:#0b0c0e}.pills a:hover{border-color:var(--ac);color:var(--ac)}
+footer{display:flex;justify-content:space-between;flex-wrap:wrap;gap:8px;padding:24px 0 40px;font:12px var(--mono);color:var(--mut)}
+@media(max-width:760px){nav .l{display:none}.psr{grid-template-columns:1fr}.hero{padding-top:56px}}
+@media print{body{background:#fff;color:#000}body:before,nav,.btns{display:none}*{color:#000!important;background:none!important}}
+</style>
+</head>
+<body>
+<nav><div style="display:flex;gap:10px;align-items:center"><b>MI</b><strong>Mustafa</strong></div>
+<div class="l"><a href="#work" data-i="nav_work"></a><a href="#how" data-i="nav_how"></a><a href="#stack" data-i="nav_stack"></a><a href="#contact" data-i="nav_contact"></a></div>
+<div class="sw"><button data-l="tr" class="on">TR</button><button data-l="en">EN</button></div></nav>
+
+<main>
+<div class="hero">
+  <span class="tag" data-i="avail"></span>
+  <h1><span data-i="h1a"></span> <em data-i="h1b"></em></h1>
+  <p class="lead" data-i="lead" data-html></p>
+  <div class="btns">
+    <a class="b p" href="#work" data-i="cta1"></a>
+    <a class="b" href="https://github.com/mustafa-z3hir" target="_blank" rel="noopener">GitHub ↗</a>
+    <a class="b" href="https://www.linkedin.com/in/mustafa-i%C5%9F%C4%B1k-643376408/" target="_blank" rel="noopener">LinkedIn ↗</a>
+    <button class="b" onclick="print()" data-i="cv"></button>
+  </div>
+  <div class="stats">
+    <div><b>6</b><small data-i="s1"></small></div>
+    <div><b>Dev + IT</b><small data-i="s2"></small></div>
+    <div><b>TR / EN</b><small data-i="s3"></small></div>
+  </div>
+</div>
+
+<section id="work">
+  <div class="eye">01 // <span data-i="nav_work"></span></div>
+  <h2 data-i="w_h"></h2>
+  <p class="sub" data-i="w_p"></p>
+  <div class="cases" id="cases"></div>
+</section>
+
+<section id="how">
+  <div class="eye">02 // <span data-i="nav_how"></span></div>
+  <h2 data-i="how_h"></h2>
+  <div class="two">
+    <div class="col"><h3>IT Support / Specialist</h3><ul id="it"></ul></div>
+    <div class="col"><h3>Software Developer (Intern)</h3><ul id="dev"></ul></div>
+  </div>
+</section>
+
+<section id="stack">
+  <div class="eye">03 // <span data-i="nav_stack"></span></div>
+  <h2 data-i="st_h"></h2>
+  <div class="grp">DEVELOPMENT</div><div class="chips" id="c1"></div>
+  <div class="grp">DATABASES</div><div class="chips" id="c2"></div>
+  <div class="grp">IT</div><div class="chips" id="c3"></div>
+  <div class="grp">AI &amp; AUTOMATION</div><div class="chips" id="c4"></div>
+</section>
+
+<section id="contact" style="border:0">
+  <div class="cbox">
+    <div class="eye">// contact</div>
+    <h2 data-i="ct_h"></h2>
+    <p class="sub" data-i="ct_p"></p>
+    <div class="pills">
+      <a href="https://www.linkedin.com/in/mustafa-i%C5%9F%C4%B1k-643376408/" target="_blank" rel="noopener">LinkedIn ↗</a>
+      <a href="https://github.com/mustafa-z3hir" target="_blank" rel="noopener">GitHub ↗</a>
+      <a href="https://dev.to/mustafaisik" target="_blank" rel="noopener">Dev.to ↗</a>
+    </div>
+  </div>
+</section>
+<footer><span>Mustafa Işık © 2026</span><span>Software Developer · İstanbul, Türkiye</span></footer>
+</main>
+
+<script>
+var T={
+tr:{nav_work:"Çözümler",nav_how:"Nasıl çalışırım",nav_stack:"Teknolojiler",nav_contact:"İletişim",
+avail:"FIRSATLARA AÇIĞIM · İSTANBUL",h1a:"Sorunu anlarım,",h1b:"çalışan çözümü kurarım.",
+lead:"Ben <b>Mustafa Işık</b>. Kurumsal ortamda hem <b>yazılım geliştiriyor</b> hem <b>BT altyapısını</b> yönetiyorum; bu yüzden sorunu hem kullanıcının hem sunucunun gözünden görürüm.",
+cta1:"Vaka çalışmalarını gör",cv:"CV indir (PDF)",s1:"Proje",s2:"Alan",s3:"İki dil",
+w_h:"Sorun → Çözüm → Sonuç",w_p:"Projelerimi özellik listesi olarak değil, çözdükleri sorun üzerinden anlatıyorum.",
+P:"Sorun",S:"Çözüm",R:"Sonuç",
+how_h:"İki rol, tek bakış açısı",
+st_h:"Kullandığım araçlar",ct_h:"Birlikte işe yarar bir şey kuralım.",ct_p:"Rol, proje veya iş birliği için LinkedIn ya da GitHub üzerinden yazabilirsiniz."},
+en:{nav_work:"Solutions",nav_how:"How I work",nav_stack:"Stack",nav_contact:"Contact",
+avail:"OPEN TO OPPORTUNITIES · ISTANBUL",h1a:"I understand the problem,",h1b:"then ship the working fix.",
+lead:"I'm <b>Mustafa Işık</b>. I <b>build software</b> and run <b>IT infrastructure</b> in a corporate setting, so I see every problem from both the user's and the server's side.",
+cta1:"See case studies",cv:"Download CV (PDF)",s1:"Projects",s2:"Fields",s3:"Bilingual",
+w_h:"Problem → Solution → Result",w_p:"I describe my projects by the problem they solve, not by a feature list.",
+P:"Problem",S:"Solution",R:"Result",
+how_h:"Two roles, one perspective",
+st_h:"Tools I use",ct_h:"Let's build something useful.",ct_p:"Reach out about roles, projects or collaboration via LinkedIn or GitHub."}
+};
+var CASES=[
+{n:"Z3Motion",st:{tr:"DEVAM EDİYOR",en:"ONGOING"},
+ p:{tr:"Bilgisayarı kullanmak için klavye/fare şart; bulut tabanlı asistanlar ise gizlilik ve gecikme sorunu yaratıyor.",en:"Using a PC requires keyboard and mouse, and cloud assistants raise privacy and latency concerns."},
+ s:{tr:"Kamera ile el jestlerini ve sesi algılayan, yapay zekâyı yerelde çalıştıran masaüstü uygulaması ve özel asistan Z3ra.",en:"A desktop app that reads hand gestures and voice with local-first AI, plus a custom assistant, Z3ra."},
+ r:{tr:"Jest ve ses ile masaüstü kontrolü; veriler cihazdan çıkmıyor. Kullanıcı girişi dahil.",en:"Gesture and voice desktop control with data staying on the device. User auth included."},
+ t:["Electron","Vite","TypeScript","Python","Computer Vision"]},
+{n:"AniVerse",st:{tr:"GELİŞTİRİLİYOR",en:"IN DEV"},
+ p:{tr:"Anime izleyicileri keşif, takip ve sohbet için birçok farklı yere dağılmış durumda.",en:"Anime fans are scattered across many tools for discovery, tracking and chatting."},
+ s:{tr:"Katalog, özel oynatıcı, izleme ilerlemesi, yorumlar, arkadaşlık, XP/rozet sistemi ve birlikte izlemeyi tek platformda toplayan tam yığın uygulama.",en:"A full-stack platform combining catalog, custom player, progress tracking, comments, friends, XP/badges and watch-together."},
+ r:{tr:"Docker Compose ile tek komutla ayağa kalkan Next.js + Express + PostgreSQL + Redis mimarisi.",en:"One-command Docker Compose stack: Next.js + Express + PostgreSQL + Redis."},
+ t:["Next.js","TypeScript","Express","Prisma","PostgreSQL","Redis","Docker"]},
+{n:"Vega Dijital — Corporate Website",st:{tr:"TAMAMLANDI",en:"DONE"},
+ p:{tr:"Kurumsal bir siteyi yönetmek için geliştiriciye bağımlı kalmamak, ziyaretçiyi ve saldırıları görebilmek gerekiyor.",en:"Running a corporate site shouldn't depend on a developer, and you need visibility into visitors and abuse."},
+ s:{tr:"PHP/Bootstrap çok sayfalı site; yönetim paneli, ziyaretçi ve tıklama analitiği, form kayıtları, ban yönetimi, bakım modu ve özel hata sayfaları.",en:"Multi-page PHP/Bootstrap site with admin panel, visitor and click analytics, form logs, ban management, maintenance mode and custom error pages."},
+ r:{tr:"Kod bilmeden bakım moduna alınabilen, izlenebilir ve güvenliği düşünülmüş kurumsal site şablonu (kurgusal marka).",en:"A monitorable, security-minded corporate template that can enter maintenance mode without code changes (fictional brand)."},
+ t:["PHP","MySQL","Bootstrap 5","JavaScript",".htaccess"]},
+{n:"Local CV Screener",st:{tr:"MASAÜSTÜ ARACI",en:"DESKTOP TOOL"},
+ p:{tr:"İK ekipleri yüzlerce CV'yi elle tarıyor; CV'leri üçüncü taraf servislere yüklemek ise KVKK riski.",en:"HR teams read hundreds of CVs by hand, and uploading them to third parties is a privacy risk."},
+ s:{tr:"CV'leri tamamen yerelde analiz eden Python uygulaması; PyInstaller ile tek .exe olarak paketlendi.",en:"A Python app that analyzes CVs fully offline, packaged as a single .exe with PyInstaller."},
+ r:{tr:"Kurulum gerektirmeyen, veriyi dışarı göndermeyen, hızlı ön eleme aracı.",en:"Install-free, offline pre-screening tool that never sends data out."},
+ t:["Python","PyInstaller","Desktop UI"]},
+{n:"Multi-AI Consensus",st:{tr:"DENEYSEL",en:"EXPERIMENTAL"},
+ p:{tr:"Tek bir yapay zekâ modelinin cevabı hatalı ya da önyargılı olabilir.",en:"A single AI model's answer can be wrong or biased."},
+ s:{tr:"Aynı soruyu birden çok modele sorup cevapları karşılaştıran ve ortak karar üreten iş akışı.",en:"A workflow that asks several models, compares answers and produces a consensus."},
+ r:{tr:"Daha güvenilir ve karşılaştırılabilir model çıktıları.",en:"More reliable, comparable model output."},
+ t:["Prompt engineering","Orchestration","Python"]},
+{n:"Roblox Obby",st:{tr:"DENEYSEL",en:"EXPERIMENTAL"},
+ p:{tr:"Klasik engel parkurlarında rekabet ve tekrar oynama motivasyonu zayıf.",en:"Classic obstacle courses lack competition and replay value."},
+ s:{tr:"Bitirme süresi ve ölüm sayısına göre ayrı sıralama tutan, özel haritalı rekabetçi parkur.",en:"A competitive course with separate leaderboards for finish time and death count on a custom map."},
+ r:{tr:"Hız ve tutarlılık için iki farklı hedef sunan oyun döngüsü.",en:"A game loop with two distinct goals: speed and consistency."},
+ t:["Lua","Roblox Studio"]}
+];
+var IT={tr:["Microsoft 365, Windows Server, Active Directory","Donanım, yazılım ve ağ sorunlarının kök neden analizi","CCTV ve erişim kontrol sistemleri","PDKS ve ZKTeco cihaz yönetimi"],
+en:["Microsoft 365, Windows Server, Active Directory","Root-cause analysis of hardware, software and network issues","CCTV and access control systems","PDKS and ZKTeco device management"]};
+var DV={tr:["Full-stack web ve REST API geliştirme","PHP tabanlı kurumsal web sitesi","Kurum içi iş araçları ve veritabanları","Yapay zekâ destekli iş akışları ve otomasyon"],
+en:["Full-stack web and REST API development","PHP-based corporate website","Internal business tools and databases","AI-assisted workflows and automation"]};
+var STK={c1:["JavaScript","TypeScript","React","Next.js","Node.js","Express","PHP","Python","C#","Tailwind","Vite","Electron","Docker"],c2:["PostgreSQL","MySQL","SQL Server","MongoDB","Prisma","Redis"],c3:["Microsoft 365","Windows Server","Active Directory","CCTV","Access Control","ZKTeco · PDKS"],c4:["AI-assisted development","Prompt engineering","Multi-model workflows","Python automation"]};
+function esc(s){return s.replace(/[&<>]/g,function(c){return {"&":"&amp;","<":"&lt;",">":"&gt;"}[c]})}
+function render(l){
+ var d=T[l];document.documentElement.lang=l;
+ document.querySelectorAll("[data-i]").forEach(function(e){var v=d[e.dataset.i];if(v!=null){e.hasAttribute("data-html")?e.innerHTML=v:e.textContent=v}});
+ document.getElementById("cases").innerHTML=CASES.map(function(c){
+  return '<article class="case"><header><h3>'+esc(c.n)+'</h3><span class="st">'+c.st[l]+'</span></header><div class="psr">'+
+  [["P","p"],["S","s"],["R","r"]].map(function(x){return '<div><h4>'+d[x[0]]+'</h4><p>'+c[x[1]][l]+'</p></div>'}).join("")+
+  '</div><div class="chips">'+c.t.map(function(t){return '<span class="chip">'+t+'</span>'}).join("")+'</div></article>'}).join("");
+ document.getElementById("it").innerHTML=IT[l].map(function(x){return "<li>"+x+"</li>"}).join("");
+ document.getElementById("dev").innerHTML=DV[l].map(function(x){return "<li>"+x+"</li>"}).join("");
+ for(var k in STK)document.getElementById(k).innerHTML=STK[k].map(function(x){return '<span class="chip">'+x+'</span>'}).join("");
+ document.querySelectorAll(".sw button").forEach(function(b){b.classList.toggle("on",b.dataset.l==l)});
+ try{localStorage.setItem("lang",l)}catch(e){}
+}
+document.querySelectorAll(".sw button").forEach(function(b){b.onclick=function(){render(b.dataset.l)}});
+var s="tr";try{s=localStorage.getItem("lang")||"tr"}catch(e){}render(s);
+</script>
+</body>
+</html>
